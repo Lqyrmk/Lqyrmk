@@ -13,7 +13,7 @@
 - ⚡️ **[turbo-skills](https://github.com/Lqyrmk/turbo-skills)** - a practical performance tuning plugin
 
 
-- 📔 **[resume-bilingual](https://github.com/Lqyrmk/resume-bilingual)** - a high-information-density, bilingual, one-page resume template
+- 📔 **[resume-one](https://github.com/Lqyrmk/resume-one)** - a high-information-density, bilingual, one-page resume template
 
 <!-- <p align="center">
   <a href="https://github.com/Lqyrmk/ai-code-tear">
