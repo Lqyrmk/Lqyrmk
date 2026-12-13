@@ -4,15 +4,16 @@
 
 - 🔬 Researching **Self-Supervised Learning** | Currently exploring **LLM** and **Agent**.
 
-- 🔭 Building **[ai-code-tear](https://github.com/Lqyrmk/ai-code-tear)** — hand-coded PyTorch implementations of deep learning models or components. (Perfect for interview warm-ups! 😉⭐)
-
 - 🌱 My digital garden: **[Bit & Piece](https://lqyrmk.github.io)**  — where ideas meet code. ✍️🚀
 
 ## Some Repos
 
-- 🧩 **[ai-tear-code](https://github.com/Lqyrmk/ai-code-tear)** - hand-coded PyTorch implementations of DL models or components
+- 🧩 **[ai-tear-code](https://github.com/Lqyrmk/ai-code-tear)** - hand-coded PyTorch implementations of DL models or components (Perfect for interview warm-ups! 😉⭐)
 
 - ⚡️ **[turbo-skills](https://github.com/Lqyrmk/turbo-skills)** - a practical performance tuning plugin
+
+
+- 📔 **[resume-bilingual](https://github.com/Lqyrmk/resume-bilingual)** - a high-information-density, bilingual, one-page resume template
 
 <!-- <p align="center">
   <a href="https://github.com/Lqyrmk/ai-code-tear">
