@@ -12,8 +12,9 @@
 
 - ⚡️ **[turbo-skills](https://github.com/Lqyrmk/turbo-skills)** - a practical performance tuning plugin
 
-
 - 📔 **[resume-one](https://github.com/Lqyrmk/resume-one)** - a high-information-density, bilingual, one-page resume template
+
+- 🔥 **[hearth](https://github.com/Lqyrmk/hearth)** - a lightweight personal to-do list
 
 <!-- <p align="center">
   <a href="https://github.com/Lqyrmk/ai-code-tear">
