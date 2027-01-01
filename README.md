@@ -16,6 +16,8 @@
 
 - 🔥 **[hearth](https://github.com/Lqyrmk/hearth)** - a lightweight personal to-do list
 
+- 📺 **[bili-daily](https://github.com/Lqyrmk/bili-daily)** - watching videos on *Bilibili*, then using AI to summarize them and sending the highlights to friends
+
 <!-- <p align="center">
   <a href="https://github.com/Lqyrmk/ai-code-tear">
     <img height="200" src="./profile/pin-ai-code-tear.svg" alt="Pinned Repository: ai-code-tear" />
